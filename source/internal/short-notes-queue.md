@@ -1,8 +1,8 @@
 # Short Notes — the queue
 
-<!-- Revision: R20261201-1548-01 -->
-<!-- Updated: 2026-12-01 15:48 +07:00 -->
-<!-- Change: Points the current editorial correction layer to Part 20; records successful snapshot refresh but no feed-confirmed new publication or candidate clearing the status gate. -->
+<!-- Revision: R20261208-1509-01 -->
+<!-- Updated: 2026-12-08 15:09 +07:00 -->
+<!-- Change: Points the current editorial correction layer to Part 21; records the refreshed Dec 8 snapshot, no additional confirmed Short publication, and a continued deliberate selection hold. -->
 
 *Candidates in rough order of readiness. Each is meant to become a standalone piece with one question, one mechanism, and as little framework vocabulary as possible.*
 
@@ -10,9 +10,9 @@ This queue is split to preserve its history without repeatedly rewriting a very 
 
 ## Current reading rule
 
-Read **Part 20 first when selecting what to prepare next**.
+Read **Part 21 first when selecting what to prepare next**.
 
-Parts 1–19 preserve earlier queue and reasoning history. Where an active editorial placement, readiness label, publication status, or old wording conflicts with Part 20, **Part 20 is the current editorial correction layer**.
+Parts 1–19 preserve earlier queue and reasoning history. Where an active editorial placement, readiness label, publication status, or old wording conflicts with Part 21, **Part 21 is the current editorial correction layer**.
 
 Semantic authority still belongs to maintained framework source and `source/where-the-framework-stands.md`. The queue is publication planning, not framework ground.
 
@@ -37,12 +37,12 @@ Semantic authority still belongs to maintained framework source and `source/wher
 17. `source/internal/short-notes-queue/part-17.md` — 2026-11-10 publication sync and `Two Things That Can't Agree Still Relate` preparation status.
 18. `source/internal/short-notes-queue/part-18.md` — 2026-11-17 publication sync and `Dormant Is Not Erased` preparation status.
 19. `source/internal/short-notes-queue/part-19.md` — 2026-11-24 publication sync and `Why Deep Time Is Slow, but We Aren't` preparation status.
-20. `source/internal/short-notes-queue/part-20.md` — **current through 2026-12-01**; publication sync and deliberate selection hold because no fresh candidate cleared its status gate.
+20. `source/internal/short-notes-queue/part-20.md` — 2026-12-01 correction layer; preserved as provenance.\n21. `source/internal/short-notes-queue/part-21.md` — **current through 2026-12-08**; refreshed publication sync and continued deliberate selection hold because no fresh candidate cleared its status gate.
 
 ## Selection discipline
 
 Before preparing a Short:
-1. read Part 20;
+1. read Part 21;
 2. follow its references to the relevant older part for candidate provenance;
 3. check current canonical source/status for semantic drift;
 4. check repository packages and publication feed;
